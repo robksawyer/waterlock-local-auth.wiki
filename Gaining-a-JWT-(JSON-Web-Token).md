@@ -26,8 +26,9 @@ A JWT is needed before most actions are able to be completed. Note: By default, 
 
 2. If an account was created for the user, the user is automatically logged in.
 3. Now, to gain the access token a.k.a JWT perform a GET request on `http://localhost:1337/user/jwt`.
-	
-        **Example response:**
+        
+	**Example response:**
+
 	```
 	{
 	  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiIxfHVuZGVmaW5lZCIsInN1YiI6InNtYWxsIGFuZCBjdXJpb3VzIiwiYXVkIjoibWlubm93IiwiZXhwIjoxNDE3NDc0OTgwMTQzLCJuYmYiOjE0MTY4NzAxODAxNDQsImlhdCI6MTQxNjg3MDE4MDE0NCwianRpIjoiMDk0ZjBhMTAtNzQyZS0xMWU0LWFkYmMtMmY1ZWM4MmNhMzE0In0.LAq4n7SMjknE0umjQCwmMsmsyazjaueXP_QxIfC_p_0",
