@@ -1,7 +1,10 @@
 A JWT is needed before most actions are able to be completed. Note: By default, the JSON web token is set to expire in 7 days. This can be updated inside of the `config/waterlock.js` file.
 
 1. Logging in/Creating an account
-	- Make a POST request with the email address, a password and the type. The type is an authentication module e.g., [waterlock-facebook-auth](https://github.com/waterlock/waterlock-local-auth), [waterlock-facebook-auth](https://github.com/waterlock/waterlock-facebook-auth). You let waterlock know that you're using this type by passing it along like `type=local` or `type=facebook`. If the email isn't found in the database, a new user is automatically created. If you're using the [waterlock-facebook-auth](https://github.com/waterlock/waterlock-facebook-auth), you'll get a facebookId in the response.
+	- Make a POST request with the email address, a password and the type. The type is an authentication module e.g., [waterlock-facebook-auth](https://github.com/waterlock/waterlock-local-auth), [waterlock-facebook-auth](https://github.com/waterlock/waterlock-facebook-auth). 
+	- You let waterlock know that you're using this type by passing it along like `type=local` or `type=facebook`. 
+	- If the email isn't found in the database, a new user is automatically created. 
+	- If you're using the [waterlock-facebook-auth](https://github.com/waterlock/waterlock-facebook-auth), you'll get a facebookId in the response.
 	
    **Example request:** `http://localhost:1337?type=local&email='me@test.com'&password='secret'`
 	
