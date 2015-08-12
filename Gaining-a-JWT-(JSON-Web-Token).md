@@ -1,5 +1,3 @@
-# Gaining a JWT (JSON Web Token)
-
 A JWT is needed before most actions are able to be completed. Note: By default, the JSON web token is set to expire in 7 days. This can be updated inside of the `config/waterlock.js` file.
 
 1. Logging in/Creating an account
