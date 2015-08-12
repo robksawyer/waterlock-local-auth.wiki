@@ -6,7 +6,10 @@ A JWT is needed before most actions are able to be completed. Note: By default, 
 	- If the email isn't found in the database, a new user is automatically created. 
 	- If you're using the [waterlock-facebook-auth](https://github.com/waterlock/waterlock-facebook-auth), you'll get a facebookId in the response.
 	
-   **Example request:** `http://localhost:1337?type=local&email='me@test.com'&password='secret'`
+   **Example request:** 
+	```
+	http://localhost:1337?type=local&email='me@test.com'&password='secret'
+	```
 	
    **Example response:**
 	```
