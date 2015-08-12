@@ -8,7 +8,7 @@ A JWT is needed before most actions are able to be completed. Note: By default, 
 	
    **Example request:** 
 	```
-	http://localhost:1337?type=local&email='me@test.com'&password='secret'
+	http://localhost:1337/auth/login?type=local&email='me@test.com'&password='secret'
 	```
 	
    **Example response:**
